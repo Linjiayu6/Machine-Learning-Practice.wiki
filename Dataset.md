@@ -119,7 +119,7 @@ print(a.shape)
 dH_dW = X.dot((Hypothesis - Y).T) / x_train_number
 
 """
-        derivative W: 2 * (y_predict_j - y_train) * x_j (only one)
+derivative W: 2 * (y_predict_j - y_train) * x_j (only one)
         """
           x1*(h1-y1) + x2*(h2-y2) + ...
           X = [
