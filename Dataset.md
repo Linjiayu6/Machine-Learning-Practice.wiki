@@ -44,9 +44,22 @@ print(data[:3])
 [column: rows]
 <pre>
 print(target[:3])
-[  
-   [ 0.03807591]
-   [-0.00188202]
-   [ 0.08529891]
+[151.  75. 141.]
+</pre>
+
+
+# 4. tranpose
+<pre>
+print(target[:3])
+[151.  75. 141.]
+</pre>
+
+
+<pre>
+print(Y[:3].reshape((-1, 1)))
+[
+ [151.]
+ [ 75.]
+ [141.]
 ]
 </pre>
