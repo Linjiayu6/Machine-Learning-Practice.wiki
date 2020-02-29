@@ -1,4 +1,4 @@
-# 1. dataset
+# 1. Dataset
 <pre>
 from sklearn import datasets
 diabetes = datasets.load_diabetes()
@@ -7,9 +7,11 @@ data = diabetes.data
 target = diabetes.target
 </pre>
 
-## 2. data
+## 2. Data
 
 3 * 10 matrix (10 features, get 3 rows)
+
+**data[:3]**
 
 <pre>
 print(data[:3])
@@ -21,6 +23,8 @@ print(data[:3])
 </pre>
 
 ## 2.1 X = data[:3][:, :1]
+**data[:3][:, :1]**
+
 <pre>
 [  
   [ 0.03807591]
@@ -31,6 +35,8 @@ print(data[:3])
 
 
 ## 2.2 X = data[:3][:1, :]
+**data[:3][:1, :]**
+
 <pre>
 [
    [ 0.03807591  0.05068012  0.06169621  0.02187235 -0.0442235  -0.03482076 -0.04340085 -0.00259226  0.01990842 -0.01764613]
@@ -38,7 +44,7 @@ print(data[:3])
 </pre>
 
 
-# 3.target
+# 3. Target
 3 * 1 vector
 
 [column: rows]
@@ -48,7 +54,10 @@ print(target[:3])
 </pre>
 
 
-# 4. tranpose
+# 4. Tranpose
+
+**Y[:3].reshape((-1, 1))**
+
 <pre>
 print(target[:3])
 [151.  75. 141.]
@@ -62,4 +71,44 @@ print(Y[:3].reshape((-1, 1)))
  [ 75.]
  [141.]
 ]
+</pre>
+
+
+# 5. X.shape
+返回(2, 5) 说明, 有两行, 每行有5个元素
+
+<pre>
+import numpy as np
+a = np.array([1,2,3])
+# (3,)
+print(a.shape)
+
+b = np.array(
+    [
+        [1,2,3,33,100],
+        [4,5,6,66,200]
+    ]
+)
+# (2, 5)
+print(b.shape)
+# 2
+print(b.shape[0])
+# 5
+print(b.shape[1])
+</pre>
+
+
+<pre>
+import numpy as np
+a = np.array([
+      [
+        [0, 1, 2, 0, 1, 2]
+      ],
+      [
+        [0, 1, 2, 0, 1, 2]
+      ]
+    ])
+
+# (2, 1, 6)
+print(a.shape)
 </pre>
