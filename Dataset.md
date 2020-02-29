@@ -113,9 +113,7 @@ a = np.array([
 print(a.shape)
 </pre>
 
-# 6. 说明
-
-# 3. 说明
+# 6. Dot product
 dH_dW = X.dot((Hypothesis - Y).T) / x_train_number
 
 """
@@ -137,3 +135,27 @@ derivative W: 2 * (y_predict_j - y_train) * x_j (only one)
 
 dH_dW = X.dot((Hypothesis - Y).T) / x_train_number
 """
+
+# 7. np.zeros((10, 1))
+np.zeros((10, 1))
+<pre>
+[[0.]
+ [0.]
+ [0.]
+ [0.]
+ [0.]
+ [0.]
+ [0.]
+ [0.]
+ [0.]
+ [0.]]
+</pre>
+
+print(np.zeros((5, 2)))
+<pre>
+[[0. 0.]
+ [0. 0.]
+ [0. 0.]
+ [0. 0.]
+ [0. 0.]]
+</pre>
