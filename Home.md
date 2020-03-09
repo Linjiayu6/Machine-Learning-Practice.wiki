@@ -1,1 +1,1 @@
-Welcome to the Linear-Regression wiki!
+Welcome to the wiki!
