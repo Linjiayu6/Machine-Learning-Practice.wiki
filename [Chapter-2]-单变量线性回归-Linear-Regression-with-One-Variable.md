@@ -1,4 +1,4 @@
-
+```
 >[第1周](http://www.ai-start.com/ml2014/html/week1.html#header-n0)
 
 2.1 模型表示
@@ -16,6 +16,9 @@
 2.7 梯度下降的线性回归
 
 2.8 接下来的内容
+
+2020.03.10 review
+```
 
 ***
 
@@ -88,11 +91,11 @@ square error function is commonly used for "regression" problems
 ### 2.5.2 梯度下降算法
 **描述：对赋值，使得按梯度下降最快方向进行，一直迭代下去，最终得到局部最小值。**
 
-![image]()
+![image](https://wx4.sinaimg.cn/mw1024/0074cDOyly1gcp5k7b1soj31a20oehbk.jpg)
 
 练习题, 第一次就做错了。
-![image]()
-
+![image](https://wx2.sinaimg.cn/mw1024/0074cDOyly1gcp5k7c570j30vi0eumyq.jpg)
+错选D, 其实是选B
 
 ***
 
@@ -141,7 +144,7 @@ a 是步调 step, 不是斜率注意一下, 可以理解为学习速率.
 - 对theta0, theta1 分别求导
 - 带入到梯度下降公式中, 不断去找 theta0, theta1的局部最优解
 
-![imgs](https://wx2.sinaimg.cn/mw1024/701c57e5ly1gbzpg6yfj7j20u00w7k2u.jpg)
+![imgs](http://wx2.sinaimg.cn/mw1024/701c57e5ly1gbzpg6yfj7j20u00w7k2u.jpg)
 
 ### 2.7.2 非常重要的例子
 
@@ -152,7 +155,7 @@ a 是步调 step, 不是斜率注意一下, 可以理解为学习速率.
 
 这种凸函数, 找到的值 都是全局最优解(没有局部最优).
 
-![imgs](https://wx4.sinaimg.cn/mw1024/701c57e5ly1gbzpg6zlpij20oq19uha8.jpg)
+![imgs](http://wx4.sinaimg.cn/mw1024/701c57e5ly1gbzpg6zlpij20oq19uha8.jpg)
 
 ### 2.7.3 Batch gradient descent
 - 我们看的是整体, 处理是着眼于整体, 整批的训练样本
