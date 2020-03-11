@@ -1,7 +1,7 @@
 [Link: 如何理解最小二乘法](https://www.matongxue.com/madocs/818.html)
 
 ## 1. 误差平方 & 误差平方最小
-
+$\sum (y_i - y_{mean})^2 $
 **算数平均数可以让误差值最小**
 
 最小二乘法: 二乘 = 平方
