@@ -11,3 +11,5 @@ Welcome to the wiki!
 
 [Math]
 - [[Math] Least Squares 最小二乘法](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BMath%5D-Least-Squares-%E6%9C%80%E5%B0%8F%E4%BA%8C%E4%B9%98%E6%B3%95)
+
+- [如何通俗地理解协方差与相关系数？](https://www.matongxue.com/madocs/568.html)
