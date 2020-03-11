@@ -15,3 +15,5 @@ Welcome to the wiki!
 - [参考: 如何通俗地理解协方差与相关系数？](https://www.matongxue.com/madocs/568.html)
 
 - [参考: 如何通俗地理解奇异值？](https://www.matongxue.com/madocs/306.html)
+
+- [参考: 如何理解主元分析（PCA）？](https://www.matongxue.com/madocs/1025.html)
