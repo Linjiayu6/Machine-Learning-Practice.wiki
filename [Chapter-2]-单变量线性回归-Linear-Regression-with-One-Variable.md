@@ -22,9 +22,9 @@
 
 ***
 
-# 2.1 Model Representaion
+# 2.1 Model Representation
 
-![image](https://user-images.githubusercontent.com/13708045/73661886-d2fd1080-46d5-11ea-8fb2-bfaacee11846.png)
+![image](http://user-images.githubusercontent.com/13708045/73661886-d2fd1080-46d5-11ea-8fb2-bfaacee11846.png)
 -> training set
 -> algorithms
 -> hypothesis (Model)
@@ -46,7 +46,7 @@ square error function is commonly used for "regression" problems
 平方误差函数 广泛应用在 回归的问题 
 ```
 
-![image](https://user-images.githubusercontent.com/13708045/73661952-f4f69300-46d5-11ea-88f6-9ab1b477374e.png)
+![image](http://user-images.githubusercontent.com/13708045/73661952-f4f69300-46d5-11ea-88f6-9ab1b477374e.png)
 
 
 ***
@@ -60,11 +60,11 @@ square error function is commonly used for "regression" problems
 - h(x) = bx 求解的是b系数, 要保证代价函数值最小, b才是局部最优解
 - 左边是给定b的值, 求解出当前模型的损失评估
 - 右边是当前损失函数值的对应值
-![image](https://user-images.githubusercontent.com/13708045/73661992-063f9f80-46d6-11ea-99d9-644b2d0a4f48.png)
+![image](http://user-images.githubusercontent.com/13708045/73661992-063f9f80-46d6-11ea-99d9-644b2d0a4f48.png)
 
 ### 2.3.2 gradient descent
 **梯度下降找的是cost function的局部最优解**
-![image](https://user-images.githubusercontent.com/13708045/73662212-5cacde00-46d6-11ea-99b8-1c119eb33556.png)
+![image](http://user-images.githubusercontent.com/13708045/73662212-5cacde00-46d6-11ea-99b8-1c119eb33556.png)
 
 如图所示, 当b=1, J(b) = 0, 该点的拟合程度是最好的。
 
@@ -72,7 +72,7 @@ square error function is commonly used for "regression" problems
 ***
 # 2.4 Cost Function III
 
-![image](https://user-images.githubusercontent.com/13708045/73662084-2a9b7c00-46d6-11ea-8d0e-a18895e694e5.png)
+![image](http://user-images.githubusercontent.com/13708045/73662084-2a9b7c00-46d6-11ea-8d0e-a18895e694e5.png)
 
 ***
 
@@ -82,7 +82,7 @@ square error function is commonly used for "regression" problems
 
 ### 2.5.1 例子
 **(1) 如果你在某一处山顶上, 每次baby step下山, 从哪个方向走会尽快下山?**
-![image](https://user-images.githubusercontent.com/13708045/74118932-724f6580-4bf8-11ea-8283-1f2e245ddef5.png)
+![image](http://user-images.githubusercontent.com/13708045/74118932-724f6580-4bf8-11ea-8283-1f2e245ddef5.png)
 
 **(2) 初始化, 如果换个方向呢? 结果会如何?**
 你会发现, 两次结果是不同的, 当然是跟初始化的位置有关系
