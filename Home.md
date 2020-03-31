@@ -13,6 +13,13 @@ Welcome to the wiki!
 
 - [[Chapter 7] 过拟合优化: 正则化Regularization](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BChapter-7%5D-%E8%BF%87%E6%8B%9F%E5%90%88%E4%BC%98%E5%8C%96:-%E6%AD%A3%E5%88%99%E5%8C%96Regularization)
 
+- [[Chapter 8] 神经网络I Neural Networks I](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BChapter-8%5D-%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9CI--Neural-Networks-I)
+
+- [[Chapter 9(*)] 反向传播公式推导](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BChapter-9(*)%5D-%E5%8F%8D%E5%90%91%E4%BC%A0%E6%92%AD%E5%85%AC%E5%BC%8F%E6%8E%A8%E5%AF%BC)
+
+- [[Chapter 9] 神经网络II Neural Networks II](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BChapter-9%5D-%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9CII-Neural-Networks-II)
+
+
 
 [Math]
 - [参考: 如何理解最小二乘法？](https://www.matongxue.com/madocs/818.html5)
