@@ -9,6 +9,11 @@ Welcome to the wiki!
 
 - [[Chapter 4] 多变量的线性回归 Linear Regression with Multiple Variables](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BChapter-4%5D-%E5%A4%9A%E5%8F%98%E9%87%8F%E7%9A%84%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92-Linear-Regression-with-Multiple-Variables)
 
+- [[Chapter 4] 多变量的线性回归 Linear Regression with Multiple Variables](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BChapter-4%5D-%E5%A4%9A%E5%8F%98%E9%87%8F%E7%9A%84%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92-Linear-Regression-with-Multiple-Variables)
+
+- [[Chapter 6] 逻辑回归 Logistic Regression](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BChapter-6%5D-%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92-Logistic-Regression)
+
+
 
 [Math]
 - [参考: 如何理解最小二乘法？](https://www.matongxue.com/madocs/818.html5)
