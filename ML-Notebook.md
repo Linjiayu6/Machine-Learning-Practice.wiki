@@ -17,6 +17,8 @@
 
 - [[Chapter 9] 神经网络II Neural Networks II](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BChapter-9%5D-%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9CII-Neural-Networks-II)
 
+- [[Chapter 10] 应用机器学习的建议 Advice for Applying Machine Learning](https://github.com/Linjiayu6/Machine-Learning-Practice/wiki/%5BChapter-10%5D-%E5%BA%94%E7%94%A8%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%BB%BA%E8%AE%AE-Advice-for-Applying-Machine-Learning)
+
 
 
 ## Math
